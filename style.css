@@ -19,15 +19,6 @@
   --mat-religione: #ffdd57;
 }
 
-/* Hover sulle celle della tabella */
-td:hover {
-  background-color: #007bff; /* blu intenso */
-  color: #fff;               /* testo bianco per contrasto */
-  cursor: pointer;
-  transition: background-color 0.3s, color 0.3s;
-}
-
-
 body {
   background: var(--bg);
   color: var(--text-dark);
@@ -56,10 +47,13 @@ h1 {
   font-size: 1.1rem;
 }
 
+.table-container {
+  overflow-x: auto; /* Scroll orizzontale su telefono */
+}
+
 table {
   width: 100%;
-  max-width: 1000px;
-  margin: 0 auto;
+  min-width: 600px;
   border-collapse: collapse;
   background: var(--card);
   border-radius: 12px;
@@ -80,12 +74,17 @@ th {
 
 td:first-child {
   font-weight: 600;
-  width: 150px;
+  width: 100px;
   background: #e9f3ea;
 }
 
-/* Hover righe */
-
+/* Hover celle */
+td:hover {
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
 
 /* Colori materie */
 .italiano { background: var(--mat-italiano); color:#fff; }
@@ -104,4 +103,12 @@ footer {
   margin-top: 25px;
   font-size: 0.9rem;
   color: #666;
+}
+
+/* Testo e tabella responsive */
+@media (max-width: 480px) {
+  td, th {
+    font-size: 12px;
+    padding: 6px;
+  }
 }
