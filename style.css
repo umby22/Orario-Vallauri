@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+:root {
+  --bg: #f5f9f4;
+  --card: #ffffff;
+  --text-dark: #1b3b1b;
+  --accent: #4caf50;
+
+  /* Colori materia */
+  --mat-italiano: #f4a261;
+  --mat-storia: #e9c46a;
+  --mat-inglese: #2a9d8f;
+  --mat-matematica: #457b9d;
+  --mat-informatica: #8ecae6;
+  --mat-sistemi: #d62828;
+  --mat-tpsit: #f77f00;
+  --mat-gp: #43aa8b;
+  --mat-motoria: #90be6d;
+  --mat-religione: #ffdd57;
+}
+
+/* Hover sulle celle della tabella */
+td:hover {
+  background-color: #007bff; /* blu intenso */
+  color: #fff;               /* testo bianco per contrasto */
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+body {
+  background: var(--bg);
+  color: var(--text-dark);
+  font-family: 'Inter', sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+#infoBox {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  background: var(--card);
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  padding: 15px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#infoBox p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+table {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #dce3dc;
+}
+
+th {
+  background: var(--accent);
+  color: #fff;
+}
+
+td:first-child {
+  font-weight: 600;
+  width: 150px;
+  background: #e9f3ea;
+}
+
+/* Hover righe */
+
+
+/* Colori materie */
+.italiano { background: var(--mat-italiano); color:#fff; }
+.storia { background: var(--mat-storia); color:#000; }
+.inglese { background: var(--mat-inglese); color:#fff; }
+.matematica { background: var(--mat-matematica); color:#fff; }
+.informatica { background: var(--mat-informatica); color:#000; }
+.sistemi { background: var(--mat-sistemi); color:#fff; }
+.tpsit { background: var(--mat-tpsit); color:#fff; }
+.gp { background: var(--mat-gp); color:#fff; }
+.motoria { background: var(--mat-motoria); color:#000; }
+.religione { background: var(--mat-religione); color:#000; }
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #666;
+}
